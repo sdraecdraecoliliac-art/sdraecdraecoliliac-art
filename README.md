@@ -1,12 +1,13 @@
 <div align="right">
-  <img src="https://gifdb.com/images/branded/high/pissed-sgt-tamora-jean-smiling-fix-it-felix-lw3w8dkiikuwvnll.gif" width="320" alt="Sgt. Tamora Jean & Fix-It Felix"/>
+  <img src="<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/8479fde6-88ab-4bf9-a22c-b8c9fb7f08e3" />
+" width="320" alt="Sgt. Tamora Jean & Fix-It Felix"/>
 </div>
 
 # Oieeee, seja bem-vindo(a) 👋
 
 ✨ **Hey! I'm Shori!** (pode me chamar de Sho)
 
-Uma desenvolvedora curiosa, aventureira e apaixonada por tecnologia!  
+Uma aventureira de coração, desenvolvedora por paixão e curiosa por natureza!  
 Gosto de explorar o universo do desenvolvimento de software, transformar ideias em projetos reais e descobrir novas maneiras de resolver problemas.
 
 ---
