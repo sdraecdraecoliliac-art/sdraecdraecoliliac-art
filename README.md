@@ -1,7 +1,7 @@
 
 <img align="right" width="280" src="https://github.com/user-attachments/assets/ce8adf64-4d01-4e81-a166-e27463542c68" alt="Shori - Full Stack Developer"/>
 
-# Oieeee, seja bem-vindo(a) 👋
+### Oieeee, seja bem-vindo(a) 👋
 
 ✨ **Hey! I'm Shori!** (pode me chamar de Sho)
 
