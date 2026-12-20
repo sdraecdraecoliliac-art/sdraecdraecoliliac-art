@@ -1,15 +1,16 @@
-<div align="right">
-  <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ce8adf64-4d01-4e81-a166-e27463542c68" />
-</div>
+
+<img align="right" width="280" src="https://github.com/user-attachments/assets/ce8adf64-4d01-4e81-a166-e27463542c68" alt="Shori - Full Stack Developer"/>
 
 # Oieeee, seja bem-vindo(a) 👋
 
 ✨ **Hey! I'm Shori!** (pode me chamar de Sho)
 
-Uma aventureira de coração, desenvolvedora por paixão e curiosa por natureza!  
+Uma aventureira de coração, desenvolvedora por paixão e curiosa por natureza!
+
 Gosto de explorar o universo do desenvolvimento de software, transformar ideias em projetos reais e descobrir novas maneiras de resolver problemas.
 
 ---
+
 
 ### 🌸 A Little About Shori
 
