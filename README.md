@@ -1,6 +1,5 @@
 <div align="right">
-  <img src="<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/8479fde6-88ab-4bf9-a22c-b8c9fb7f08e3" />
-" width="320" alt="Sgt. Tamora Jean & Fix-It Felix"/>
+  <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ce8adf64-4d01-4e81-a166-e27463542c68" />
 </div>
 
 # Oieeee, seja bem-vindo(a) 👋
